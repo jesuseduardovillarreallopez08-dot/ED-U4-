@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.eduardosystems.ae4.controller.Tree4Controller"
+      spacing="10">
+
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+    <Label text="Static Binary Tree #4 - INORDER"
+           style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <Label fx:id="infoLabel"/>
+
+    <TextArea fx:id="outputArea" prefRowCount="6" wrapText="true"/>
+
+    <Button text="INORDER"
+            onAction="#handleInorder"
+            style="-fx-font-size: 14px;"/>
+</VBox>

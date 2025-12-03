@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.eduardosystems.gd4.controller.Graph9Controller"
+      spacing="10">
+
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+    <Label text="Dynamic Graph #9 - BFS"
+           style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <Label fx:id="infoLabel"/>
+
+    <!-- Add vertex -->
+    <HBox spacing="10">
+        <TextField fx:id="vertexField" promptText="Vertex"/>
+        <Button text="Add Vertex" onAction="#handleAddVertex"/>
+    </HBox>
+
+    <!-- Add edge -->
+    <HBox spacing="10">
+        <TextField fx:id="v1Field" promptText="V1"/>
+        <TextField fx:id="v2Field" promptText="V2"/>
+        <Button text="Add Edge" onAction="#handleAddEdge"/>
+    </HBox>
+
+    <!-- BFS -->
+    <HBox spacing="10">
+        <TextField fx:id="startField" promptText="Start"/>
+        <Button text="Run BFS" onAction="#handleBFS"/>
+    </HBox>
+
+    <Button text="Show Graph" onAction="#handleShowGraph"/>
+
+    <TextArea fx:id="outputArea" prefRowCount="10" wrapText="true"/>
+</VBox>

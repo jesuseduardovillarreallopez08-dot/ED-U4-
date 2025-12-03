@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.eduardosystems.ad3.controller.Tree8Controller"
+      spacing="10">
+
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+    <Label text="Dynamic Binary Tree #8 - INORDER"
+           style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <Label fx:id="infoLabel"/>
+
+    <HBox spacing="10">
+        <TextField fx:id="inputField" promptText="Enter value / Ingresa valor"/>
+        <Button text="Insert" onAction="#handleInsert"/>
+    </HBox>
+
+    <Button text="Show INORDER"
+            onAction="#handleInorder"
+            style="-fx-font-size: 14px;"/>
+
+    <TextArea fx:id="outputArea" prefRowCount="6" wrapText="true"/>
+</VBox>
